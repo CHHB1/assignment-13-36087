@@ -1,0 +1,1 @@
+| 2026-11-16 | Week 3 (Assignment 3) | Interpretation auditor & confused classmate | Recomputed means, medians, and flagged-value shifts in Python; audited every AI interpretation sentence and rejected unverified causal/income claims. | Kept recomputed figures and clear median-vs-mean explanation; rejected claims requiring missing income, margin, or household data. |
